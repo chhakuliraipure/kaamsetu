@@ -1,0 +1,10 @@
+{
+  "users": [],
+  "jobs": [
+    {"id":"job1","title":"Water pump repair","category":"Water Pump / Plumbing","description":"Water motor not pumping, needs check and repair","location":"Shastri Nagar","budget":350,"status":"open","customerName":"Priya S.","workerId":null,"createdAt":"2026-06-21T09:00:00.000Z"},
+    {"id":"job2","title":"Fan installation","category":"Electrical / Fan Work","description":"Ceiling fan installation in two rooms","location":"Gandhi Chowk","budget":250,"status":"open","customerName":"Anita K.","workerId":null,"createdAt":"2026-06-21T09:05:00.000Z"},
+    {"id":"job3","title":"Digging work","category":"Digging Work","description":"Small pit digging for water tank base","location":"Nehru Colony","budget":600,"status":"open","customerName":"Rajesh M.","workerId":null,"createdAt":"2026-06-21T09:10:00.000Z"}
+  ],
+  "messages": [],
+  "payments": []
+}

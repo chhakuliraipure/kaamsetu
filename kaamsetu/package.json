@@ -1,0 +1,15 @@
+{
+  "name": "kaamsetu-complete-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KaamSetu daily labour employment app - frontend and backend working demo",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run dev",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
